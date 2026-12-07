@@ -21,7 +21,6 @@ For user input, **three buttons** are included. Each represents one function men
 
 ## Documentation
 
-[ESP32 datasheet](https://documentation.espressif.com/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf)
-[OLED Display Module datasheet](https://www.lcsc.com/datasheet/C18723015.pdf)
+[ESP32 datasheet](https://documentation.espressif.com/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf), [OLED Display Module datasheet](https://www.lcsc.com/datasheet/C18723015.pdf)
 
 [^1]: As mentioned earlier, the circuit can retain power even after this switch has been set to the OFF position
