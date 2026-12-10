@@ -12,7 +12,8 @@
 
 ### In progress
 
-
+- [ ] README - add power supply explanation
+- [ ] README - swap punctuation and a footnote reference
 
 ### Finished
 
