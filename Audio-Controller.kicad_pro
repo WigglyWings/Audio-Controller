@@ -695,13 +695,13 @@
         "uuid": "10cd2110-82a0-4b34-848a-8c73d865da83"
       }
     ],
-    "used_designators": "#PWR1-15,C1-12,H1,J1,OLED1,Q1-4,R1-8,SW1-3,TP1-4,U1",
+    "used_designators": "#PWR1-24,C1-18,D1-2,H1,J1,OLED1,P1,Q1-4,R1-12,SW1-3,TP1-6,U1-5",
     "variants": []
   },
   "sheets": [
     [
       "10cd2110-82a0-4b34-848a-8c73d865da83",
-      "Audio kontoler"
+      "Audio-Controller"
     ],
     [
       "a56bc8e6-b4a5-4f88-968b-18953e7726cc",
@@ -710,6 +710,10 @@
     [
       "6efc81f5-ca1a-4d1e-9d6b-5551c5f96502",
       "Microcontroller"
+    ],
+    [
+      "9e4fc87e-7d65-4a55-ba64-09b794b07a86",
+      "Power Supply"
     ]
   ],
   "text_variables": {},
