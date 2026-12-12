@@ -980,36 +980,34 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "X087-2832TSWIG02-H14:X087-2832TSWIG02-H14"
+		(symbol "lcsc_imported:X087-2832TSWIG02-H14"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "OLED1"
-				(at 7.62 -6.3499 0)
+				(at 10.16 14.224 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
 			(property "Value" "X087-2832TSWIG02-H14"
-				(at 7.62 -8.8899 0)
+				(at 19.558 12.192 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Footprint" "X087-2832TSWIG02-H14:OLED-SMD_X087-2832TSWIG02-H14"
-				(at -1.27 -31.75 0)
+			(property "Footprint" "lcsc_footprints:C18723015_OLED-SMD_X087-2832TSWIG02-H14"
+				(at 0 -25.146 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1020,7 +1018,7 @@
 				)
 			)
 			(property "Datasheet" "https://www.lcsc.com/datasheet/C18723015.pdf"
-				(at -1.27 -34.29 0)
+				(at 0 -27.432 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1030,19 +1028,8 @@
 					)
 				)
 			)
-			(property "Description" ""
-				(at 0 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "OLED Displays Modules"
-				(at 0 0 0)
+			(property "Description" "X087-2832TSWIG02-H14"
+				(at 0.254 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3151,123 +3138,6 @@
 		)
 	)
 	(symbol
-		(lib_id "X087-2832TSWIG02-H14:X087-2832TSWIG02-H14")
-		(at 200.66 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "84e2b224-da65-4147-a552-9cc0962d8569")
-		(property "Reference" "OLED1"
-			(at 208.28 105.4099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "X087-2832TSWIG02-H14"
-			(at 208.28 107.9499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "X087-2832TSWIG02-H14:OLED-SMD_X087-2832TSWIG02-H14"
-			(at 199.39 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C18723015.pdf"
-			(at 199.39 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 200.66 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "c882b00a-fd21-4548-b885-ea5168c2e096")
-		)
-		(pin "12"
-			(uuid "f4b8c487-3591-44d7-b1f2-e4945d34d89c")
-		)
-		(pin "2"
-			(uuid "3d672b66-702c-43d4-ac4c-54c43f0a9b90")
-		)
-		(pin "10"
-			(uuid "aaaad7a7-4537-44b3-a084-0abed09e82a5")
-		)
-		(pin "8"
-			(uuid "867f1cd1-65d1-4b8c-85ce-f3ba72779b53")
-		)
-		(pin "11"
-			(uuid "e57e77bf-aa92-4f00-9757-b3787650786a")
-		)
-		(pin "3"
-			(uuid "26f5730b-2201-4d27-bcbf-670af1e86074")
-		)
-		(pin "5"
-			(uuid "1ce537fb-697e-48dd-a4be-e36bf33fc25a")
-		)
-		(pin "13"
-			(uuid "23d7309e-1dd2-4a21-80ce-162a6a94436a")
-		)
-		(pin "1"
-			(uuid "1858b3d3-9882-40d9-baf4-fd31b7f28efd")
-		)
-		(pin "14"
-			(uuid "ff4b303e-c791-4956-938e-5412b60f2b94")
-		)
-		(pin "7"
-			(uuid "c029132c-4544-45d9-8f21-229c482d7938")
-		)
-		(pin "9"
-			(uuid "0308d724-082c-4f95-bc20-7ba89eb1aedf")
-		)
-		(pin "6"
-			(uuid "24f52c3e-c372-43d9-b132-ee546783c83e")
-		)
-		(instances
-			(project "Audio-Controller"
-				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "OLED1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 83.82 73.66 90)
 		(unit 1)
@@ -4026,6 +3896,124 @@
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
 					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lcsc_imported:X087-2832TSWIG02-H14")
+		(at 200.66 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e89a2481-23ac-4431-885a-ce31235c961c")
+		(property "Reference" "OLED1"
+			(at 208.28 97.7899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "X087-2832TSWIG02-H14"
+			(at 208.28 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C18723015_OLED-SMD_X087-2832TSWIG02-H14"
+			(at 200.66 124.206 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C18723015.pdf"
+			(at 200.66 126.492 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "X087-2832TSWIG02-H14"
+			(at 200.914 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bb833a5e-2465-4b26-bd2b-fe692555c11a")
+		)
+		(pin "1"
+			(uuid "91627450-a0ae-4da5-b792-a7d4edb78013")
+		)
+		(pin "4"
+			(uuid "2e6e0284-fa0a-4654-9e74-4a510936ad04")
+		)
+		(pin "5"
+			(uuid "c7874f9a-0e19-4a8b-881a-e29135dafca7")
+		)
+		(pin "3"
+			(uuid "1e655019-29ab-4a18-9c9c-297802ca43c4")
+		)
+		(pin "8"
+			(uuid "87e27dfd-744e-44f8-89c0-072897f9bb33")
+		)
+		(pin "6"
+			(uuid "2aeee915-70bb-4bcf-9047-362db618ca58")
+		)
+		(pin "7"
+			(uuid "7ee519ec-adbb-4bb7-b732-c1739a14bc38")
+		)
+		(pin "14"
+			(uuid "51a137b2-0df0-4ca9-a396-c8bb44239e98")
+		)
+		(pin "10"
+			(uuid "cbc4eaa4-7414-4ed3-b2d1-82f6917815f2")
+		)
+		(pin "9"
+			(uuid "cf658d2d-7b74-4923-8f78-833a93ca3589")
+		)
+		(pin "12"
+			(uuid "69de41db-8f4e-4a4d-a0df-3a90299e75d8")
+		)
+		(pin "11"
+			(uuid "f6bf1e46-10e6-4e39-9d8b-da00aca9d37e")
+		)
+		(pin "13"
+			(uuid "bf2be7a9-8a67-45dc-8346-3e09665d6a0d")
+		)
+		(instances
+			(project "Audio-Controller"
+				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
+					(reference "OLED1")
 					(unit 1)
 				)
 			)
