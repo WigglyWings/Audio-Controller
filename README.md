@@ -17,7 +17,7 @@ The main component is an **ESP32-WROOM-32E-N4** MCU, which implements Bluetooth 
 
 To solve this problem, the MCU holds the power input ON using a P-channel MOSFET, with an N-channel MOSFET acting as its gate driver. This system introduces a small leakage current even when the device is turned off. The MCU also monitors the unregulated supply voltage via its ADC ensuring the whole system works as intended. A **3.7V LiPo** battery is used as the power source. It can be recharged using a **USB** port located on the PCB. During normal operation, this battery would not fully discharge due to the minimum of 3.5V the OLED display module VBAT-IN connection requires for its internal charge pump.
 
-For user input, **three buttons** are included. Each represents one function mentioned in the "Features" section. A **potentiometer** is used for volume control and a basic **SPST switch** for power toggling[^1]. An additional BOOT selection and RESET button can be found on the PCB, however they should not be exposed for the user to interact with them and are implemented only for easing development.
+For user input, **three buttons** are included. Each represents one function mentioned in the "Features" section. A **potentiometer** is used for volume control and a basic **SPST switch** for power toggling.[^1] An additional BOOT selection and RESET button can be found on the PCB, however they should not be exposed for the user to interact with them and are implemented only for easing development.
 
 ## Documentation
 
