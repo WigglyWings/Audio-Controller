@@ -2826,6 +2826,18 @@
 		(uuid "595c29a8-97ad-42ce-b610-11b52e47a914")
 	)
 	(rectangle
+		(start 106.68 88.9)
+		(end 146.05 118.11)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9749afd5-9f0e-4e01-8eee-f5e6da1ba55f")
+	)
+	(rectangle
 		(start 26.67 25.4)
 		(end 85.09 76.2)
 		(stroke
@@ -2933,6 +2945,38 @@
 		)
 		(uuid "b000abe5-87d7-4f3e-a3f1-610a1689b682")
 	)
+	(text "Battery voltage divider"
+		(exclude_from_sim no)
+		(at 119.634 87.376 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+		)
+		(uuid "d393e588-fb99-4279-ab24-6d07f2d8fe3d")
+	)
+	(text_box "This is used by the MCU to monitor battery voltage"
+		(exclude_from_sim no)
+		(at 107.95 90.17 0)
+		(size 27.94 5.9929)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4e02dfb2-3cf2-4798-8ad8-1f7101b38e8f")
+	)
 	(text_box "Substantial Q3 source-drain resistance is required for flawless operation of the current sense circuit"
 		(exclude_from_sim no)
 		(at 152.4 65.6224 0)
@@ -2980,12 +3024,6 @@
 		(uuid "01898e6f-c966-4acb-b472-7454da1ec23b")
 	)
 	(junction
-		(at 55.88 130.81)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0d626222-4e08-4dcb-adfc-b66eabec82bd")
-	)
-	(junction
 		(at 231.14 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3026,6 +3064,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3ccc27b0-4448-4665-97e1-e7c6fc89bf47")
+	)
+	(junction
+		(at 125.73 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "484e5437-ecfb-4102-a1e8-cedb1006f689")
 	)
 	(junction
 		(at 191.77 35.56)
@@ -3193,7 +3237,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 130.81) (xy 55.88 133.35)
+			(xy 55.88 128.27) (xy 55.88 130.81)
 		)
 		(stroke
 			(width 0)
@@ -3290,16 +3334,6 @@
 			(type default)
 		)
 		(uuid "3950a261-599c-4294-9cd2-4543bb54e517")
-	)
-	(wire
-		(pts
-			(xy 48.26 130.81) (xy 55.88 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3df7d615-2bf4-4b86-8cc2-4f116f779db6")
 	)
 	(wire
 		(pts
@@ -3523,7 +3557,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 166.37) (xy 82.55 166.37)
+			(xy 74.93 166.37) (xy 78.74 166.37)
 		)
 		(stroke
 			(width 0)
@@ -3550,16 +3584,6 @@
 			(type default)
 		)
 		(uuid "6db2ad56-249f-4c6b-885b-53918637a707")
-	)
-	(wire
-		(pts
-			(xy 55.88 130.81) (xy 55.88 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "702f6182-f6ad-45a8-8e21-101cc1e5cc41")
 	)
 	(wire
 		(pts
@@ -3683,6 +3707,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 106.68) (xy 125.73 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89488095-e84b-45b2-8af1-7dbad68ab3b9")
+	)
+	(wire
+		(pts
 			(xy 233.68 35.56) (xy 231.14 35.56)
 		)
 		(stroke
@@ -3710,6 +3744,16 @@
 			(type default)
 		)
 		(uuid "9574084f-9fb4-4704-99c7-929ba7b9cfb5")
+	)
+	(wire
+		(pts
+			(xy 78.74 166.37) (xy 78.74 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95c44a41-419c-42cf-929a-3ed3250bebfa")
 	)
 	(wire
 		(pts
@@ -3750,6 +3794,16 @@
 			(type default)
 		)
 		(uuid "9ec06ae2-a10c-4ed9-a32d-0ca3874496ff")
+	)
+	(wire
+		(pts
+			(xy 125.73 106.68) (xy 128.27 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ec0885a-b44f-4bbc-96da-1fc7fe8df873")
 	)
 	(wire
 		(pts
@@ -3873,6 +3927,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 106.68) (xy 140.97 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be54893f-b669-4f45-9653-4114d3c4fbaa")
+	)
+	(wire
+		(pts
 			(xy 40.64 102.87) (xy 31.75 102.87)
 		)
 		(stroke
@@ -3903,6 +3967,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 106.68) (xy 140.97 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6f7eb48-0847-4a07-bc95-e6e4b9800c7d")
+	)
+	(wire
+		(pts
 			(xy 109.22 35.56) (xy 118.11 35.56)
 		)
 		(stroke
@@ -3910,6 +3984,16 @@
 			(type default)
 		)
 		(uuid "cb039c54-fb1f-4ed5-a3a4-8ffe44f2f153")
+	)
+	(wire
+		(pts
+			(xy 111.76 106.68) (xy 115.57 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdd2fb72-33cf-4a88-b826-8f6c91438769")
 	)
 	(wire
 		(pts
@@ -3923,6 +4007,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 106.68) (xy 125.73 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1e85af0-b251-4843-abbf-a46402582b70")
+	)
+	(wire
+		(pts
 			(xy 52.07 179.07) (xy 54.61 179.07)
 		)
 		(stroke
@@ -3930,6 +4024,16 @@
 			(type default)
 		)
 		(uuid "d634f0ba-432b-4bb8-ab63-718d757a0212")
+	)
+	(wire
+		(pts
+			(xy 125.73 111.76) (xy 129.54 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d72c5707-409d-4373-a060-76ddd6eed1ae")
 	)
 	(wire
 		(pts
@@ -4003,6 +4107,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 101.6) (xy 111.76 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9465c03-ef9b-49e3-b4d8-eec1330297bb")
+	)
+	(wire
+		(pts
 			(xy 82.55 113.03) (xy 82.55 110.49)
 		)
 		(stroke
@@ -4061,25 +4175,15 @@
 		)
 		(uuid "25da3dc6-5f68-4109-9a69-91dfe0523c3c")
 	)
-	(label "-BATT"
-		(at 82.55 166.37 180)
+	(label "+BATT"
+		(at 111.76 101.6 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "8f2adb47-e090-4f58-89a0-3c7adce10dad")
-	)
-	(label "-BAT"
-		(at 48.26 130.81 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bf89eac7-67a6-4431-b9cb-6114a923b24c")
+		(uuid "8a19ab8d-a4df-4f5b-bd7d-448fbb6da304")
 	)
 	(label "+BATT"
 		(at 74.93 118.11 180)
@@ -4156,6 +4260,17 @@
 			(justify left)
 		)
 		(uuid "b2ab95f8-13a2-4eee-b607-a0dabaf57ad1")
+	)
+	(hierarchical_label "VBAT"
+		(shape output)
+		(at 129.54 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c8c0d976-e6ad-4b4e-ae6a-3ef62cbfe751")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -5004,6 +5119,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 140.97 109.22 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4a70cdc4-32b6-411f-ac2f-ff5c6960d77f")
+		(property "Reference" "#PWR035"
+			(at 140.97 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 140.97 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 140.97 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 140.97 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "463691c0-3115-46ba-a4b6-642bb9330952")
+		)
+		(instances
+			(project "Audio-Controller"
+				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 226.06 41.91 0)
 		(mirror y)
@@ -5160,6 +5354,84 @@
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
 					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 78.74 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "58c48cff-faf2-42ce-a486-329fcbca6ff7")
+		(property "Reference" "#PWR034"
+			(at 78.74 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 78.74 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 78.74 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abbf2056-a17d-4794-982d-24cd80d51d18")
+		)
+		(instances
+			(project "Audio-Controller"
+				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -5741,6 +6013,87 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 119.38 106.68 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ab93f550-3baa-4179-8107-535e6c12dfce")
+		(property "Reference" "R20"
+			(at 119.38 100.965 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470kΩ"
+			(at 119.38 103.505 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 104.902 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 119.38 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cbd9acc7-3337-4aad-ace8-00f96da13041")
+		)
+		(pin "2"
+			(uuid "2cb59b9d-665a-46d5-9293-1841a3e3c3c8")
+		)
+		(instances
+			(project "Audio-Controller"
+				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 68.58 129.54 180)
 		(unit 1)
 		(body_style 1)
@@ -6073,7 +6426,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 55.88 133.35 0)
+		(at 55.88 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6084,7 +6437,7 @@
 		(fields_autoplaced yes)
 		(uuid "c51c0647-6980-489e-a61c-4da735a87945")
 		(property "Reference" "#PWR016"
-			(at 55.88 139.7 0)
+			(at 55.88 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6095,7 +6448,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 55.88 138.43 0)
+			(at 55.88 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6105,7 +6458,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 133.35 0)
+			(at 55.88 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6116,7 +6469,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 133.35 0)
+			(at 55.88 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6127,7 +6480,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 55.88 133.35 0)
+			(at 55.88 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6722,6 +7075,87 @@
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
 					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 132.08 106.68 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f271b2f6-aff1-4dc5-be6a-46840e52d2ba")
+		(property "Reference" "R21"
+			(at 132.08 100.965 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100kΩ"
+			(at 132.08 103.505 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 104.902 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "77527e77-e530-49a5-87dd-7d04a6361430")
+		)
+		(pin "2"
+			(uuid "1a2c2e9b-a0de-4fae-b655-73bd85251fa1")
+		)
+		(instances
+			(project "Audio-Controller"
+				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
+					(reference "R21")
 					(unit 1)
 				)
 			)

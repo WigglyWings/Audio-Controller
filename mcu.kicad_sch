@@ -1573,17 +1573,6 @@
 		)
 		(uuid "78e63e5f-2d5b-45b9-bdaa-732302dc33b0")
 	)
-	(text "Analog:\n- Volume knob\n- Vdd feedback\nDigital\n- Next/Previous track\n- Start/stop"
-		(exclude_from_sim no)
-		(at 37.592 146.304 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "792d816a-ec0d-4641-b5cf-14db84abae1b")
-	)
 	(text "Voltage source decoupling"
 		(exclude_from_sim no)
 		(at 175.26 36.576 0)
@@ -1708,6 +1697,26 @@
 		)
 		(uuid "7d5e8908-3aa9-4a18-8e0a-70cca206a67e")
 	)
+	(text_box "ENCA and ENCB must be configured in software to be pulled-up"
+		(exclude_from_sim no)
+		(at 110.49 102.4524 0)
+		(size 26.67 8.0376)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "9f80eaab-a2ca-4707-8197-fecc9ddbcd1f")
+	)
 	(text_box "I^{2}C pull-ups are located in the hierarchical sheet containing the OLED Display"
 		(exclude_from_sim no)
 		(at 110.49 124.46 0)
@@ -1779,8 +1788,52 @@
 		(uuid "ead5156f-2a7b-4c14-b3a5-b71901eefc6d")
 	)
 	(no_connect
+		(at 99.06 115.57)
+		(uuid "12334dfa-bcf9-4e33-9829-8d3e2dac3c65")
+	)
+	(no_connect
+		(at 99.06 87.63)
+		(uuid "1f7f5ebc-acbc-481d-8603-bffaca998b10")
+	)
+	(no_connect
+		(at 99.06 125.73)
+		(uuid "29f092e8-0c61-4a67-929b-d387dc31c3d2")
+	)
+	(no_connect
+		(at 99.06 130.81)
+		(uuid "5a06aa22-0726-4310-8679-892eef658ade")
+	)
+	(no_connect
+		(at 99.06 118.11)
+		(uuid "83847931-8448-4862-9f49-2930a1ebc729")
+	)
+	(no_connect
+		(at 99.06 95.25)
+		(uuid "84842b0d-c2f2-4c68-b767-75a2e90211bc")
+	)
+	(no_connect
+		(at 99.06 113.03)
+		(uuid "b4ac7224-e2b8-44a7-859e-c8262eeae7f4")
+	)
+	(no_connect
+		(at 99.06 133.35)
+		(uuid "c20e4127-862d-4e7e-b671-229a8705f8d9")
+	)
+	(no_connect
 		(at 99.06 92.71)
 		(uuid "d4608242-4c18-4eca-8c0e-5b6b099d9eaf")
+	)
+	(no_connect
+		(at 99.06 90.17)
+		(uuid "dd3bd37f-5b0b-45fb-9ed2-5b5c8c6de6dd")
+	)
+	(no_connect
+		(at 99.06 135.89)
+		(uuid "e4f1f524-f5db-41d2-9126-02bda4587571")
+	)
+	(no_connect
+		(at 99.06 128.27)
+		(uuid "f5aa3f63-e741-41ea-b25a-7f7da76f394a")
 	)
 	(wire
 		(pts
@@ -1844,6 +1897,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 85.09) (xy 68.58 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1381da8c-0e7a-40af-b41a-68c2acd20259")
+	)
+	(wire
+		(pts
 			(xy 247.65 55.88) (xy 250.19 55.88)
 		)
 		(stroke
@@ -1874,6 +1937,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 82.55) (xy 68.58 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b89a6eb-0d53-4f9e-8275-c4fc5581990e")
+	)
+	(wire
+		(pts
 			(xy 99.06 77.47) (xy 106.68 77.47)
 		)
 		(stroke
@@ -1891,6 +1964,16 @@
 			(type default)
 		)
 		(uuid "39814147-b4a2-471f-b020-58d77f8b5aeb")
+	)
+	(wire
+		(pts
+			(xy 101.6 107.95) (xy 99.06 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aadd2e1-4bfb-4d24-9554-051f8bec6346")
 	)
 	(wire
 		(pts
@@ -1914,6 +1997,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 100.33) (xy 99.06 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f24eac2-5266-4352-a172-57bc2e2bc8f0")
+	)
+	(wire
+		(pts
 			(xy 60.96 74.93) (xy 60.96 77.47)
 		)
 		(stroke
@@ -1931,6 +2024,16 @@
 			(type default)
 		)
 		(uuid "5f5e69b0-04c6-4cdf-bebc-0ff71319d09d")
+	)
+	(wire
+		(pts
+			(xy 101.6 105.41) (xy 99.06 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60162cd1-ecfd-42f8-a3d5-78b4607ea57e")
 	)
 	(wire
 		(pts
@@ -2014,6 +2117,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 102.87) (xy 99.06 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83991af0-1276-4d2e-8e1c-8893bf8f3865")
+	)
+	(wire
+		(pts
 			(xy 243.84 49.53) (xy 250.19 49.53)
 		)
 		(stroke
@@ -2084,6 +2197,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 110.49) (xy 99.06 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b22e3db9-fd22-4091-abd2-f0d89398cafa")
+	)
+	(wire
+		(pts
 			(xy 196.85 110.49) (xy 193.04 110.49)
 		)
 		(stroke
@@ -2151,6 +2274,16 @@
 			(type default)
 		)
 		(uuid "ea6aa707-6446-486c-a15a-cd195b1601cb")
+	)
+	(wire
+		(pts
+			(xy 101.6 97.79) (xy 99.06 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea9dd33c-3862-4386-aba6-2a6d4f4f96dc")
 	)
 	(wire
 		(pts
@@ -2451,6 +2584,17 @@
 		)
 		(uuid "1faf9a74-7fc3-42d8-a30e-5d2570b14162")
 	)
+	(hierarchical_label "SW3"
+		(shape input)
+		(at 101.6 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3ffdc8a3-f932-4be6-97c8-5c12e609ac54")
+	)
 	(hierarchical_label "VDD"
 		(shape input)
 		(at 247.65 55.88 180)
@@ -2473,6 +2617,17 @@
 		)
 		(uuid "5005cb8d-71de-4764-83e9-893b62d6b9bb")
 	)
+	(hierarchical_label "VBATT"
+		(shape input)
+		(at 66.04 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6a7ae89d-9288-4841-ba70-8621056c545c")
+	)
 	(hierarchical_label "SDA"
 		(shape bidirectional)
 		(at 101.6 123.19 0)
@@ -2484,6 +2639,39 @@
 		)
 		(uuid "8a122933-e4f5-473b-aba7-f855b541caba")
 	)
+	(hierarchical_label "SW1"
+		(shape input)
+		(at 101.6 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9064978a-3105-4749-94ca-20e5f847038e")
+	)
+	(hierarchical_label "ENCB"
+		(shape input)
+		(at 101.6 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cc9a2320-6fe6-47a2-a74b-43c4984cadcc")
+	)
+	(hierarchical_label "PMOS_I"
+		(shape input)
+		(at 66.04 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e314fa7d-5203-4549-afe6-e8354e9e0dee")
+	)
 	(hierarchical_label "VDD"
 		(shape input)
 		(at 83.82 69.85 90)
@@ -2494,6 +2682,39 @@
 			(justify left)
 		)
 		(uuid "e34051a2-d9ea-4d86-9438-0012d4d97ece")
+	)
+	(hierarchical_label "ENCA"
+		(shape input)
+		(at 101.6 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e952f14a-0d48-4a43-a12b-d68c1ee92826")
+	)
+	(hierarchical_label "PWR"
+		(shape output)
+		(at 101.6 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f1edb373-2667-46b6-b03e-7bf16ce62463")
+	)
+	(hierarchical_label "SW2"
+		(shape input)
+		(at 101.6 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fa3b2505-e7ba-40da-8817-b3317233365b")
 	)
 	(symbol
 		(lib_id "power:GND")
