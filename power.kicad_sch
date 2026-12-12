@@ -2827,7 +2827,7 @@
 	)
 	(rectangle
 		(start 26.67 25.4)
-		(end 74.93 76.2)
+		(end 85.09 76.2)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3050,12 +3050,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "826b8209-529d-4fd6-a0d2-fd629dee1174")
-	)
-	(junction
-		(at 64.77 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "87cb68a7-6c3e-4adb-8a97-56da597c469d")
 	)
 	(junction
 		(at 68.58 123.19)
@@ -3539,6 +3533,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 50.8) (xy 74.93 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ccaeb5d-b571-420e-89bb-4aef83946c66")
+	)
+	(wire
+		(pts
 			(xy 39.37 166.37) (xy 41.91 166.37)
 		)
 		(stroke
@@ -3579,7 +3583,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 50.8) (xy 62.23 50.8)
+			(xy 62.23 50.8) (xy 74.93 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3769,6 +3773,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 63.5) (xy 74.93 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1987bb3-a7f5-407f-8ded-cd08329f8bcb")
+	)
+	(wire
+		(pts
 			(xy 125.73 35.56) (xy 118.11 35.56)
 		)
 		(stroke
@@ -3886,16 +3900,6 @@
 			(type default)
 		)
 		(uuid "c67c3809-a363-4645-895c-d78ecd8dd51b")
-	)
-	(wire
-		(pts
-			(xy 64.77 53.34) (xy 64.77 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca015f7d-bdab-4cbf-ae45-c9fc8743aa5d")
 	)
 	(wire
 		(pts
@@ -4308,6 +4312,84 @@
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
 					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 74.93 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ab83c0d-3752-4b1b-bf9a-4cd08d4ee89d")
+		(property "Reference" "#PWR031"
+			(at 74.93 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 74.93 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 74.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a28c679a-850d-4f00-b51a-ada565f3a504")
+		)
+		(instances
+			(project "Audio-Controller"
+				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -6480,6 +6562,88 @@
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
 					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 74.93 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f007bf2b-f382-4ca9-821d-7c7a08c92813")
+		(property "Reference" "R19"
+			(at 77.47 58.4199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1kΩ"
+			(at 77.47 60.9599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.152 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 74.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ad904247-65d9-48e5-b72f-df9d4967d3af")
+		)
+		(pin "2"
+			(uuid "af2d70f4-efe6-4540-a284-8a40a8de6754")
+		)
+		(instances
+			(project "Audio-Controller"
+				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
+					(reference "R19")
 					(unit 1)
 				)
 			)
