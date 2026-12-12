@@ -3102,12 +3102,6 @@
 		(uuid "98d433a6-bb4a-4072-ac57-952b7bbcad66")
 	)
 	(junction
-		(at 163.83 35.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "99f695c9-ba2e-4ba2-8957-cbe27418b318")
-	)
-	(junction
 		(at 55.88 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3214,6 +3208,16 @@
 			(type default)
 		)
 		(uuid "131f236a-df1e-4d43-b3aa-180c53bfdd3f")
+	)
+	(wire
+		(pts
+			(xy 163.83 33.02) (xy 163.83 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18e09104-827e-49c7-acff-b952a4496925")
 	)
 	(wire
 		(pts
@@ -3327,7 +3331,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 35.56) (xy 163.83 35.56)
+			(xy 151.13 35.56) (xy 191.77 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3634,16 +3638,6 @@
 			(type default)
 		)
 		(uuid "7a4a5f47-2a63-4b6a-b4b2-4ddfae31b745")
-	)
-	(wire
-		(pts
-			(xy 163.83 35.56) (xy 163.83 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7afca5c1-d3b1-499c-8e18-8df3f6cbfd73")
 	)
 	(wire
 		(pts
@@ -4047,16 +4041,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 35.56) (xy 191.77 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5d9955c-58d0-4e7f-8879-2aebbafd7daf")
-	)
-	(wire
-		(pts
 			(xy 82.55 100.33) (xy 82.55 102.87)
 		)
 		(stroke
@@ -4249,6 +4233,17 @@
 			(justify left)
 		)
 		(uuid "aac1266f-4b07-496a-bc49-d52df5bc4e10")
+	)
+	(hierarchical_label "VDD"
+		(shape output)
+		(at 163.83 33.02 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "adb8c2f7-5202-4609-b240-6d230d569b64")
 	)
 	(hierarchical_label "VBUS"
 		(shape output)
