@@ -329,6 +329,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 100.33) (xy 186.69 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c53ec522-fd94-4421-899d-1cb2f0971f44")
+	)
+	(wire
+		(pts
 			(xy 90.17 95.25) (xy 90.17 119.38)
 		)
 		(stroke
@@ -336,6 +346,16 @@
 			(type default)
 		)
 		(uuid "e9c57ce5-6ade-4738-9bea-650ee7e1a0c8")
+	)
+	(wire
+		(pts
+			(xy 166.37 102.87) (xy 186.69 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eea656fc-2cde-41ff-9f46-20ce60e15d06")
 	)
 	(wire
 		(pts
@@ -619,6 +639,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "OLED_PWRUP" output
+			(at 166.37 100.33 0)
+			(uuid "a549362e-41e3-4105-9027-c8487d4f271f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OLED_RST" output
+			(at 166.37 102.87 0)
+			(uuid "10d1488b-fd43-49b6-ac49-d50527556427")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances

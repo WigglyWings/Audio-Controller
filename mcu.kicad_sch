@@ -1788,10 +1788,6 @@
 		(uuid "ead5156f-2a7b-4c14-b3a5-b71901eefc6d")
 	)
 	(no_connect
-		(at 99.06 115.57)
-		(uuid "12334dfa-bcf9-4e33-9829-8d3e2dac3c65")
-	)
-	(no_connect
 		(at 99.06 87.63)
 		(uuid "1f7f5ebc-acbc-481d-8603-bffaca998b10")
 	)
@@ -1810,10 +1806,6 @@
 	(no_connect
 		(at 99.06 95.25)
 		(uuid "84842b0d-c2f2-4c68-b767-75a2e90211bc")
-	)
-	(no_connect
-		(at 99.06 113.03)
-		(uuid "b4ac7224-e2b8-44a7-859e-c8262eeae7f4")
 	)
 	(no_connect
 		(at 99.06 133.35)
@@ -1907,6 +1899,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 115.57) (xy 101.6 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13c7246f-c2ef-41df-bbe6-16a6d0e2fcdc")
+	)
+	(wire
+		(pts
 			(xy 247.65 55.88) (xy 250.19 55.88)
 		)
 		(stroke
@@ -1944,6 +1946,16 @@
 			(type default)
 		)
 		(uuid "2b89a6eb-0d53-4f9e-8275-c4fc5581990e")
+	)
+	(wire
+		(pts
+			(xy 101.6 113.03) (xy 99.06 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2edb4369-b8df-43d9-8122-b3c7cf0adbfb")
 	)
 	(wire
 		(pts
@@ -2044,6 +2056,16 @@
 			(type default)
 		)
 		(uuid "63bc2273-705e-4c65-8c7a-0bfa37bcbe7c")
+	)
+	(wire
+		(pts
+			(xy 83.82 69.85) (xy 83.82 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d2ef530-cc4b-40cd-974d-e2f07e4c49f6")
 	)
 	(wire
 		(pts
@@ -2214,16 +2236,6 @@
 			(type default)
 		)
 		(uuid "b30d14fc-fe6e-4cf1-8dbd-da7f071fcc59")
-	)
-	(wire
-		(pts
-			(xy 83.82 69.85) (xy 83.82 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9508369-3770-4be9-8f36-5f89de5fd5ee")
 	)
 	(wire
 		(pts
@@ -2584,6 +2596,17 @@
 		)
 		(uuid "1faf9a74-7fc3-42d8-a30e-5d2570b14162")
 	)
+	(hierarchical_label "OLED_RST"
+		(shape output)
+		(at 101.6 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2f5455c3-eaf7-48c3-ac67-7cdffed296da")
+	)
 	(hierarchical_label "SW3"
 		(shape input)
 		(at 101.6 102.87 0)
@@ -2649,6 +2672,17 @@
 			(justify left)
 		)
 		(uuid "9064978a-3105-4749-94ca-20e5f847038e")
+	)
+	(hierarchical_label "OLED_PWRUP"
+		(shape output)
+		(at 101.6 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "adc7e8b1-ba2e-4139-b760-55eb229c00a1")
 	)
 	(hierarchical_label "ENCB"
 		(shape input)
