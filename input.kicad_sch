@@ -990,7 +990,7 @@
 		)
 		(uuid "fcd3fe2c-9970-4e86-b208-8f934f526701")
 	)
-	(text_box "C19-C20 part capacitance of 47μF was selected due to the dielectric DC bias voltage and temperature propeties lower this capacitance approximately down to the desired 22μF."
+	(text_box "C19-C21 part capacitance of 47μF was selected due to the dielectric DC bias voltage and temperature propeties lower this capacitance approximately down to the desired 22μF."
 		(exclude_from_sim no)
 		(at 92.71 142.24 0)
 		(size 62.23 8.0376)

@@ -1536,7 +1536,7 @@
 		)
 		(uuid "3c48c2cf-29cc-4796-ac90-30c79c05d2c3")
 	)
-	(text_box "R1 value is calculated using the following formula: (V_{IREF} - V_{SS}) / IREF\nDefault value of 560kΩ is used"
+	(text_box "R15 value is calculated using the following formula: (V_{IREF} - V_{SS}) / IREF\nDefault value of 560kΩ is used"
 		(exclude_from_sim no)
 		(at 140.97 114.8732 0)
 		(size 41.91 8.3168)
