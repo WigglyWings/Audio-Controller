@@ -2964,7 +2964,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "13ba72a9-9675-4076-9986-63ea79bdcb0e")
-		(property "Reference" "C10"
+		(property "Reference" "C7"
 			(at 48.26 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3028,7 +3028,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/6efc81f5-ca1a-4d1e-9d6b-5551c5f96502"
-					(reference "C10")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -3203,7 +3203,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ae98533-8746-423b-8170-8851e2f1642a")
-		(property "Reference" "C9"
+		(property "Reference" "C11"
 			(at 237.49 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3267,7 +3267,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/6efc81f5-ca1a-4d1e-9d6b-5551c5f96502"
-					(reference "C9")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -3286,7 +3286,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "385f4289-6a09-43db-902e-ae2fb45c7929")
-		(property "Reference" "SW1"
+		(property "Reference" "SW2"
 			(at 201.93 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3348,7 +3348,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/6efc81f5-ca1a-4d1e-9d6b-5551c5f96502"
-					(reference "SW1")
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -3366,7 +3366,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3989fabc-4da3-4218-9b68-9b61ccc0e745")
-		(property "Reference" "R7"
+		(property "Reference" "R10"
 			(at 58.42 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3430,7 +3430,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/6efc81f5-ca1a-4d1e-9d6b-5551c5f96502"
-					(reference "R7")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -3448,7 +3448,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "403da30b-5fb9-4214-a442-c9561c6cf07c")
-		(property "Reference" "C11"
+		(property "Reference" "C8"
 			(at 171.45 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3512,7 +3512,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/6efc81f5-ca1a-4d1e-9d6b-5551c5f96502"
-					(reference "C11")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -3608,7 +3608,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6c8e451c-7932-4625-bc76-032241241fa5")
-		(property "Reference" "C12"
+		(property "Reference" "C9"
 			(at 184.15 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3672,7 +3672,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/6efc81f5-ca1a-4d1e-9d6b-5551c5f96502"
-					(reference "C12")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -3769,7 +3769,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "770bf24d-eaf3-448a-9cd1-5f1c7eabcd03")
-		(property "Reference" "U1"
+		(property "Reference" "U4"
 			(at 85.9633 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3935,7 +3935,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/6efc81f5-ca1a-4d1e-9d6b-5551c5f96502"
-					(reference "U1")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -4265,7 +4265,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b9f75acf-b84f-43e1-98c6-4275f82b18d1")
-		(property "Reference" "C8"
+		(property "Reference" "C10"
 			(at 196.85 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4329,7 +4329,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/6efc81f5-ca1a-4d1e-9d6b-5551c5f96502"
-					(reference "C8")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -4427,7 +4427,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e39f50ad-fb88-4fa8-8f81-0be807c3f810")
-		(property "Reference" "SW2"
+		(property "Reference" "SW3"
 			(at 242.57 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4489,7 +4489,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/6efc81f5-ca1a-4d1e-9d6b-5551c5f96502"
-					(reference "SW2")
+					(reference "SW3")
 					(unit 1)
 				)
 			)

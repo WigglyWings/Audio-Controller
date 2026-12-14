@@ -2547,7 +2547,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0837d7f3-e51b-46be-b5cf-9cbe0cb9f8d3")
-		(property "Reference" "R5"
+		(property "Reference" "R14"
 			(at 165.1 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2611,7 +2611,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "R5")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -2707,7 +2707,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "42bc1cc5-2b7c-4683-9e67-568d06961a0d")
-		(property "Reference" "Q1"
+		(property "Reference" "Q3"
 			(at 88.519 56.5149 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2807,7 +2807,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "Q1")
+					(reference "Q3")
 					(unit 1)
 				)
 			)
@@ -2825,7 +2825,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48f66af7-c085-4fb2-8822-88d7c53b9b48")
-		(property "Reference" "C2"
+		(property "Reference" "C13"
 			(at 113.03 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2889,7 +2889,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "C2")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -2907,7 +2907,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4cd41f8f-eddc-41c2-a8fd-0983e78eda6a")
-		(property "Reference" "C6"
+		(property "Reference" "C17"
 			(at 96.52 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2971,7 +2971,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "C6")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -3067,7 +3067,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7a56ae23-57c0-4f2f-bb1a-73d7b7ba316b")
-		(property "Reference" "C5"
+		(property "Reference" "C16"
 			(at 83.82 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3131,7 +3131,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "C5")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -3149,7 +3149,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8cc8d1dc-25de-4ee0-a3b5-d23ffbdc6e1b")
-		(property "Reference" "R1"
+		(property "Reference" "R11"
 			(at 83.82 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3211,7 +3211,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "R1")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -3229,7 +3229,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9b1f1d1a-525a-45dc-b5f2-1b08566f5f90")
-		(property "Reference" "C3"
+		(property "Reference" "C14"
 			(at 55.88 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3293,7 +3293,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "C3")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -3311,7 +3311,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a2d36a64-6634-455c-a28c-56e8c3b2459b")
-		(property "Reference" "C1"
+		(property "Reference" "C12"
 			(at 100.33 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3375,7 +3375,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "C1")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -3471,7 +3471,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b46292c8-b51f-4043-add5-af7b20dc4c83")
-		(property "Reference" "Q2"
+		(property "Reference" "Q4"
 			(at 93.98 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3571,7 +3571,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "Q2")
+					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -3667,7 +3667,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d2b90e79-afca-48a1-bf12-810b382d4539")
-		(property "Reference" "C7"
+		(property "Reference" "C18"
 			(at 110.49 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3731,7 +3731,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "C7")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -3749,7 +3749,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d68ba794-6d7c-4d30-8caa-aa49ce1ce8f9")
-		(property "Reference" "R3"
+		(property "Reference" "R15"
 			(at 189.23 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3813,7 +3813,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "R3")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -3831,7 +3831,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dba3ff26-9dc8-43b6-a2f6-4ad09bd1c909")
-		(property "Reference" "C4"
+		(property "Reference" "C15"
 			(at 68.58 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3895,7 +3895,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "C4")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -4031,7 +4031,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eeb820e4-3cd2-4e46-be17-5b8409da32bf")
-		(property "Reference" "R4"
+		(property "Reference" "R13"
 			(at 154.94 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4095,7 +4095,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "R4")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -4113,7 +4113,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f0eac8e5-7b7e-4be0-858d-329b4bf6862c")
-		(property "Reference" "R2"
+		(property "Reference" "R12"
 			(at 82.55 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4177,7 +4177,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "R2")
+					(reference "R12")
 					(unit 1)
 				)
 			)
