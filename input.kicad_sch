@@ -476,24 +476,26 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at -3.556 8.382 0)
+			(property "Reference" "SW7"
+				(at 6.35 1.2701 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Value" "EC10E1220505"
-				(at 1.778 6.35 0)
+				(at 6.35 -1.2699 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Footprint" "lcsc_footprints:C160888_SW-TH_EC10EXXXXXXX"
@@ -523,6 +525,16 @@
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Součástka" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -739,7 +751,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin free line
 					(at -1.27 -7.62 90)
 					(length 2.54)
 					(name ""
@@ -757,7 +769,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin free line
 					(at 1.27 -7.62 90)
 					(length 2.54)
 					(name ""
@@ -2782,6 +2794,16 @@
 		(property "Description" "EC10E1220505"
 			(at 114.3 84.074 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Součástka" ""
+			(at 114.3 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

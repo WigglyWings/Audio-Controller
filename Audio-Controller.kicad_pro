@@ -707,7 +707,7 @@
         "uuid": "10cd2110-82a0-4b34-848a-8c73d865da83"
       }
     ],
-    "used_designators": "#PWR1-36,+BATT1,\\-BATT1,C1-22,D1-2,H1,J1,JP1,OLED1-2,P1,Q1-4,R1-23,SW1-8,TP1-6,U1-6",
+    "used_designators": "#FLG1-3,#PWR1-38,+BATT1,\\-BATT1,C1-22,D1-2,H1,J1-2,JP1,OLED1-2,P1,Q1-4,R1-23,SW1-8,TP1-6,U1-6",
     "variants": []
   },
   "sheets": [
