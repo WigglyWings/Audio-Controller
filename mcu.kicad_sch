@@ -3400,7 +3400,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3989fabc-4da3-4218-9b68-9b61ccc0e745")
-		(property "Reference" "R10"
+		(property "Reference" "R12"
 			(at 58.42 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3464,7 +3464,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/6efc81f5-ca1a-4d1e-9d6b-5551c5f96502"
-					(reference "R10")
+					(reference "R12")
 					(unit 1)
 				)
 			)

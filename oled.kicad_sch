@@ -1536,7 +1536,7 @@
 		)
 		(uuid "3c48c2cf-29cc-4796-ac90-30c79c05d2c3")
 	)
-	(text_box "R15 value is calculated using the following formula: (V_{IREF} - V_{SS}) / IREF\nDefault value of 560kΩ is used"
+	(text_box "R17 value is calculated using the following formula: (V_{IREF} - V_{SS}) / IREF\nDefault value of 560kΩ is used"
 		(exclude_from_sim no)
 		(at 140.97 114.8732 0)
 		(size 41.91 8.3168)
@@ -2547,7 +2547,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0837d7f3-e51b-46be-b5cf-9cbe0cb9f8d3")
-		(property "Reference" "R14"
+		(property "Reference" "R16"
 			(at 165.1 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2611,7 +2611,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "R14")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -2740,7 +2740,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/fdn338p-d.pdf"
 			(at 77.47 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -2787,6 +2787,16 @@
 		(property "Sim.Pins" "1=D 2=G 3=S"
 			(at 74.93 66.04 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Součástka" ""
+			(at 90.17 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3149,7 +3159,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8cc8d1dc-25de-4ee0-a3b5-d23ffbdc6e1b")
-		(property "Reference" "R11"
+		(property "Reference" "R13"
 			(at 83.82 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3211,7 +3221,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "R11")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -3749,7 +3759,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d68ba794-6d7c-4d30-8caa-aa49ce1ce8f9")
-		(property "Reference" "R15"
+		(property "Reference" "R17"
 			(at 189.23 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3813,7 +3823,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "R15")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -4031,7 +4041,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eeb820e4-3cd2-4e46-be17-5b8409da32bf")
-		(property "Reference" "R13"
+		(property "Reference" "R15"
 			(at 154.94 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4095,7 +4105,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "R13")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -4113,7 +4123,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f0eac8e5-7b7e-4be0-858d-329b4bf6862c")
-		(property "Reference" "R12"
+		(property "Reference" "R14"
 			(at 82.55 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4177,7 +4187,7 @@
 		(instances
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/a56bc8e6-b4a5-4f88-968b-18953e7726cc"
-					(reference "R12")
+					(reference "R14")
 					(unit 1)
 				)
 			)
