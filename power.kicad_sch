@@ -2846,10 +2846,125 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 26.67 156.21)
-		(end 86.36 191.77)
+		(end 88.9 191.77)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3033,7 +3148,7 @@
 	)
 	(text_box "3.7V LiPo battery is to be used"
 		(exclude_from_sim no)
-		(at 50.8 185.42 0)
+		(at 53.34 185.2817 0)
 		(size 33.02 3.9483)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -3106,10 +3221,22 @@
 		(uuid "36e80e74-7f50-43dc-93b2-945927eebbd0")
 	)
 	(junction
-		(at 77.47 168.91)
+		(at 44.45 176.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3874222a-c7ab-491e-893d-847cddc8484a")
+	)
+	(junction
+		(at 80.01 168.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3ccc27b0-4448-4665-97e1-e7c6fc89bf47")
+	)
+	(junction
+		(at 59.69 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3d1a1c8e-e24e-4a91-ab6c-373b12ef9177")
 	)
 	(junction
 		(at 125.73 114.3)
@@ -3172,6 +3299,12 @@
 		(uuid "bd10836f-1bfb-4012-84b0-395eecfed4ba")
 	)
 	(junction
+		(at 57.15 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c484c8cf-9fdb-481d-b5eb-9dec529e1553")
+	)
+	(junction
 		(at 246.38 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3182,6 +3315,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cb49fa22-5b16-4099-89bc-26cbde1f8829")
+	)
+	(junction
+		(at 208.28 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf840353-9f40-4587-862a-a6f1558898ba")
 	)
 	(junction
 		(at 46.99 64.77)
@@ -3250,6 +3389,16 @@
 			(type default)
 		)
 		(uuid "105f9abe-4f83-4ce4-a851-62efc87de346")
+	)
+	(wire
+		(pts
+			(xy 41.91 176.53) (xy 44.45 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1156131e-fe8c-47e4-b065-12eb5b8e09ab")
 	)
 	(wire
 		(pts
@@ -3373,6 +3522,26 @@
 	)
 	(wire
 		(pts
+			(xy 44.45 171.45) (xy 44.45 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31922bc0-35e3-45f4-af19-a57368113fdb")
+	)
+	(wire
+		(pts
+			(xy 59.69 167.64) (xy 59.69 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32a74258-4e13-4573-9576-7348ce0a3716")
+	)
+	(wire
+		(pts
 			(xy 261.62 45.72) (xy 261.62 50.8)
 		)
 		(stroke
@@ -3383,13 +3552,23 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 35.56) (xy 226.06 35.56)
+			(xy 151.13 35.56) (xy 208.28 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3950a261-599c-4294-9cd2-4543bb54e517")
+	)
+	(wire
+		(pts
+			(xy 208.28 34.29) (xy 208.28 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b4b53ee-1272-4add-84b9-a891e6860032")
 	)
 	(wire
 		(pts
@@ -3450,6 +3629,16 @@
 			(type default)
 		)
 		(uuid "48848ec4-c4c6-4ad0-a800-ab1b4c787e23")
+	)
+	(wire
+		(pts
+			(xy 57.15 106.68) (xy 57.15 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48b54c88-3ad6-46a0-aeb3-4b509f2c1068")
 	)
 	(wire
 		(pts
@@ -3533,16 +3722,6 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 171.45) (xy 44.45 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e440a99-eafb-4127-9d2c-e19053d346c7")
-	)
-	(wire
-		(pts
 			(xy 46.99 64.77) (xy 39.37 64.77)
 		)
 		(stroke
@@ -3550,6 +3729,16 @@
 			(type default)
 		)
 		(uuid "603e7a73-0612-4400-aff1-c43f559d7156")
+	)
+	(wire
+		(pts
+			(xy 57.15 109.22) (xy 58.42 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "617162f1-b03c-4de3-bafb-1cf936c95cb0")
 	)
 	(wire
 		(pts
@@ -3603,7 +3792,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 181.61) (xy 57.15 181.61)
+			(xy 69.85 181.61) (xy 57.15 181.61)
 		)
 		(stroke
 			(width 0)
@@ -3643,7 +3832,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 168.91) (xy 81.28 168.91)
+			(xy 80.01 168.91) (xy 83.82 168.91)
 		)
 		(stroke
 			(width 0)
@@ -3743,7 +3932,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 171.45) (xy 77.47 171.45)
+			(xy 77.47 171.45) (xy 80.01 171.45)
 		)
 		(stroke
 			(width 0)
@@ -3803,7 +3992,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 168.91) (xy 77.47 171.45)
+			(xy 80.01 168.91) (xy 80.01 171.45)
 		)
 		(stroke
 			(width 0)
@@ -3863,7 +4052,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 168.91) (xy 81.28 171.45)
+			(xy 83.82 168.91) (xy 83.82 171.45)
 		)
 		(stroke
 			(width 0)
@@ -3873,7 +4062,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 176.53) (xy 67.31 181.61)
+			(xy 69.85 176.53) (xy 69.85 181.61)
 		)
 		(stroke
 			(width 0)
@@ -3993,6 +4182,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 35.56) (xy 226.06 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abd56296-f049-4949-9b2e-ef6aaff176f3")
+	)
+	(wire
+		(pts
 			(xy 158.75 43.18) (xy 151.13 43.18)
 		)
 		(stroke
@@ -4013,7 +4212,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 168.91) (xy 59.69 168.91)
+			(xy 57.15 168.91) (xy 62.23 168.91)
 		)
 		(stroke
 			(width 0)
@@ -4030,16 +4229,6 @@
 			(type default)
 		)
 		(uuid "b8c75237-cd95-407c-959f-966ab5dd806b")
-	)
-	(wire
-		(pts
-			(xy 57.15 116.84) (xy 57.15 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bcf27243-9780-4f87-99ab-f94ad3c630dc")
 	)
 	(wire
 		(pts
@@ -4093,7 +4282,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 168.91) (xy 77.47 168.91)
+			(xy 77.47 168.91) (xy 80.01 168.91)
 		)
 		(stroke
 			(width 0)
@@ -4170,6 +4359,16 @@
 			(type default)
 		)
 		(uuid "db4eda8b-9994-4b39-ada5-3850393ac312")
+	)
+	(wire
+		(pts
+			(xy 57.15 109.22) (xy 57.15 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd7e5a1c-4ad2-446c-8adf-db67bdfcf87e")
 	)
 	(wire
 		(pts
@@ -4543,6 +4742,84 @@
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 59.69 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0e37fb50-1760-4de4-858b-7ae23dedd66b")
+		(property "Reference" "#FLG05"
+			(at 59.69 165.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 59.69 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.69 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 59.69 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "236065da-8504-4fce-b3cb-c09187c0809c")
+		)
+		(instances
+			(project "Audio-Controller"
+				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -5076,6 +5353,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 41.91 176.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2bb5c7f7-6f0d-4fcc-bd9b-7e7d2892449a")
+		(property "Reference" "#FLG07"
+			(at 40.005 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 38.1 176.5299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 41.91 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 41.91 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "238b9613-fb48-4239-930d-5ae66bc30330")
+		)
+		(instances
+			(project "Audio-Controller"
+				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
+					(reference "#FLG07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 67.31 100.33 0)
 		(unit 1)
@@ -5562,7 +5918,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 81.28 171.45 0)
+		(at 83.82 171.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5573,7 +5929,7 @@
 		(fields_autoplaced yes)
 		(uuid "58c48cff-faf2-42ce-a486-329fcbca6ff7")
 		(property "Reference" "#PWR021"
-			(at 81.28 177.8 0)
+			(at 83.82 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5584,7 +5940,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 81.28 176.53 0)
+			(at 83.82 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5594,7 +5950,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 171.45 0)
+			(at 83.82 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5605,7 +5961,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 171.45 0)
+			(at 83.82 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5616,7 +5972,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 81.28 171.45 0)
+			(at 83.82 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6210,6 +6566,84 @@
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 208.28 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "951aec92-dd97-4799-b42a-58bc8c7d0cb9")
+		(property "Reference" "#FLG04"
+			(at 208.28 32.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 208.28 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 208.28 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06f47670-5531-489a-abc6-eae7970b0e22")
+		)
+		(instances
+			(project "Audio-Controller"
+				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -6874,7 +7308,7 @@
 	)
 	(symbol
 		(lib_id "lcsc_imported:RY2201")
-		(at 67.31 170.18 0)
+		(at 69.85 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6885,7 +7319,7 @@
 		(fields_autoplaced yes)
 		(uuid "c5e13a0c-1b53-4453-bc31-bdd0c30c0e79")
 		(property "Reference" "U2"
-			(at 67.31 161.29 0)
+			(at 69.85 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6895,7 +7329,7 @@
 			)
 		)
 		(property "Value" "RY2201"
-			(at 67.31 163.83 0)
+			(at 69.85 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6905,7 +7339,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 67.31 180.34 0)
+			(at 69.85 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6916,7 +7350,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251630_RYCHIP-Semiconductor-Inc--RY2201_C370889.pdf"
-			(at 65.024 170.053 0)
+			(at 67.564 170.053 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6927,7 +7361,7 @@
 			)
 		)
 		(property "Description" "Battery protection IC"
-			(at 67.31 170.18 0)
+			(at 69.85 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6938,7 +7372,7 @@
 			)
 		)
 		(property "LCSC" "C370889"
-			(at 67.31 170.18 0)
+			(at 69.85 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6949,7 +7383,7 @@
 			)
 		)
 		(property "Manufacturer" "RYCHiP(蕊源)"
-			(at 67.31 170.18 0)
+			(at 69.85 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7835,6 +8269,85 @@
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
 					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 58.42 109.22 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f9baf683-5d7f-4d1b-99c9-b1fdffa49f8f")
+		(property "Reference" "#FLG06"
+			(at 60.325 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 57.658 106.934 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 58.42 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "88f5d9a3-6015-440e-87ac-450150c62a85")
+		)
+		(instances
+			(project "Audio-Controller"
+				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/9e4fc87e-7d65-4a55-ba64-09b794b07a86"
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)
