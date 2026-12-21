@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 4.25 0)
 		(layer "F.SilkS")
-		(uuid "f619466d-3d32-46ca-9a7d-567287ad08df")
+		(uuid "32b4480d-55c2-4fe0-8196-b091b4c744f5")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "C49234152_SW-SMD_4P-L6_0-W6_0-P4_50-LS9_0-H7_3"
 		(at 0 6.25 0)
 		(layer "F.Fab")
-		(uuid "c2904fbd-73cf-4243-b351-8229bef667bf")
+		(uuid "cdba1cd6-857b-4a6a-aeca-fd39b0c37367")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2e2cb37d-0a10-416d-901b-1faccde02c40")
+		(uuid "5a14d8e4-67d0-4a4f-a7a1-d3abb3b7fe95")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "75d976ee-d57d-4167-b1bf-21536b687022")
+		(uuid "d3d11703-34b3-4a40-b28b-61c29e9fb263")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -51,7 +51,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "21ccd330-31de-43fa-9f25-39ba3285d578")
+		(uuid "9fb4b871-3759-4250-a2d0-d710dcab0de2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -68,7 +68,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "ec0dc108-11b9-4213-8eaa-410f793db55f")
+		(uuid "42c2183a-5ddb-493b-91e0-3d92cbaf58da")
 	)
 	(fp_line
 		(start -3 3)
@@ -78,7 +78,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "41a1ae85-b5c7-4a5d-85c8-7f7ba218e162")
+		(uuid "0e0bef33-bcad-4b7d-b1ed-bb9f2549a23c")
 	)
 	(fp_line
 		(start 3 -3)
@@ -88,7 +88,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "34ba5fe3-f0a2-4a6b-824f-0ce08c8e8b58")
+		(uuid "85728e0b-c6bc-4bfe-92ef-70040088d030")
 	)
 	(fp_line
 		(start 3 3)
@@ -98,7 +98,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "8830458e-5285-4ee9-9128-0a4829c38c75")
+		(uuid "9fe0756c-d658-4a66-b292-7e12f68acbc5")
 	)
 	(fp_circle
 		(center 0 0)
@@ -109,7 +109,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "c4bf8e21-15b3-463d-b55e-5d1534bc11bd")
+		(uuid "5bde3537-40a6-4509-9ef5-3d4cc2312b42")
 	)
 	(fp_line
 		(start -3 -3)
@@ -119,7 +119,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "0c0318a4-bc6e-4997-ace9-ce3391904757")
+		(uuid "e30a8f5d-7695-4e86-b390-d8d407da01fd")
 	)
 	(fp_line
 		(start -3 3)
@@ -129,7 +129,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "dfe6e51c-f50c-4bcb-b39f-2d0abfc18435")
+		(uuid "ab68a5d0-6a26-4924-9e39-de059405054b")
 	)
 	(fp_line
 		(start 3 -3)
@@ -139,7 +139,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "af71b2ed-02d2-48d7-b6a0-3e4a30118bed")
+		(uuid "bf1cdc13-7be6-4941-bfc3-1e45495ffbb8")
 	)
 	(fp_line
 		(start 3 3)
@@ -149,7 +149,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "37727985-a476-41ff-b78a-d41930ec2a33")
+		(uuid "996b2d98-46d5-423a-83cf-ddff0493c761")
 	)
 	(fp_rect
 		(start -5.5 -3.5)
@@ -160,12 +160,12 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "4a2542e5-80bc-434a-a294-99990ddb5037")
+		(uuid "b700dd74-cadb-418c-be49-d13627e9719a")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "3cb365fe-4af6-4f7e-8167-d8207de21f09")
+		(uuid "c60d3617-ff10-4c00-bf1b-80784515c83a")
 		(effects
 			(font
 				(size 1 1)
@@ -177,25 +177,25 @@
 		(at -4.2 -2.25)
 		(size 1.8 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "19d8cf9e-d0ce-4d9a-ac01-296b3959426f")
+		(uuid "9128bac9-c707-4584-aafd-b7c29dcbd074")
+	)
+	(pad "1" smd rect
+		(at -4.2 2.25)
+		(size 1.8 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6dc2618e-7057-47f0-99bb-7f5ec7d25738")
 	)
 	(pad "2" smd rect
 		(at 4.2 -2.25)
 		(size 1.8 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "19d5e6ef-fbd1-44af-88fc-442cc364027c")
+		(uuid "f271817e-b270-4153-9c25-86af88dd58ba")
 	)
-	(pad "3" smd rect
-		(at -4.2 2.25)
-		(size 1.8 1)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "78679b06-10dd-4631-9867-9d3b9a68ebe9")
-	)
-	(pad "4" smd rect
+	(pad "2" smd rect
 		(at 4.2 2.25)
 		(size 1.8 1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "6eba8a34-bf67-4050-b5ea-01596bfcccfb")
+		(uuid "40103d3a-3e84-460b-9439-f8e420e0f480")
 	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/libs/lcsc/3dmodels/C49234152.wrl"
