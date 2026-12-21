@@ -3092,10 +3092,30 @@
 		)
 		(uuid "4e02dfb2-3cf2-4798-8ad8-1f7101b38e8f")
 	)
-	(text_box "3.7V LiPo battery is to be used"
+	(text_box "R7 is a current-sense resistor monitoring current flowing through Q1. If SW1 is opened, this current increases and a shutdown sequence is initiated by the MCU."
 		(exclude_from_sim no)
-		(at 53.34 185.2817 0)
-		(size 33.02 3.9483)
+		(at 157.48 72.39 0)
+		(size 40.64 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "98c4eb40-997c-493a-8771-375071a9a5d7")
+	)
+	(text_box "3.7V LiPo battery is used"
+		(exclude_from_sim no)
+		(at 58.42 185.2817 0)
+		(size 27.94 3.9483)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -3111,6 +3131,26 @@
 			(justify left top)
 		)
 		(uuid "ca8effb6-930a-4794-a7c3-fe081fe08362")
+	)
+	(text_box "VBUS is regulated to 3.3V"
+		(exclude_from_sim no)
+		(at 245.11 55.88 0)
+		(size 27.94 3.9483)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "dd20dba3-848e-4e6d-8fea-3b2f9fe18a9a")
 	)
 	(junction
 		(at 41.91 106.68)
