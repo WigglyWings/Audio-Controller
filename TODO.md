@@ -7,9 +7,9 @@
 
 ### In progress
 
-- [ ] Assign a footprint to each component
+- [ ] Design a PCB
 - [ ] Check schematic notes and edit/add where necesarry
 
 ### Finished
 
-- [x] Reassing component designation numbers
+- [x] Assign a footprint to each component
