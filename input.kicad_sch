@@ -1536,7 +1536,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "lcsc_footprints:C49234152_SW-SMD_4P-L6_0-W6_0-P4_50-LS9_0-H7_3"
 			(at 140.97 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -1699,7 +1699,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "lcsc_footprints:C49234152_SW-SMD_4P-L6_0-W6_0-P4_50-LS9_0-H7_3"
 			(at 187.96 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -2870,7 +2870,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "lcsc_footprints:C49234152_SW-SMD_4P-L6_0-W6_0-P4_50-LS9_0-H7_3"
 			(at 93.98 121.92 0)
 			(hide yes)
 			(show_name no)
