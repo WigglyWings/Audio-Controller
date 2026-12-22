@@ -42,5 +42,7 @@ On the bottom of the PCB are located four test pads connected to the ESP32 UART 
 | C<sub>battery</sub>   | 400   | mAh  |
 | t<sub>lifespan</sub>  | 6     | h    |
 
-Voltage output by the INA181 can be found with the formula $$U_{OUT} = I_{LOAD} * R_{SENSE} * 100$$
-For detection of the battery voltage the following voltage divider formula can be used. $$U_{BATT} = U_{DIVIDER}(frac{R_10 + R_11}{R_11})$$
+Voltage output by the INA181 can be found with the formula\
+$$U_{OUT} = I_{LOAD} * R_{SENSE} * 100$$\
+For detection of the battery voltage the following voltage divider formula can be used.\
+$$U_{BATT} = U_{DIVIDER}(\frac{R_10 + R_11}{R_11})$$
