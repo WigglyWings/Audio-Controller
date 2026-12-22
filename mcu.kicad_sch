@@ -3735,7 +3735,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RXD"
+		(property "Value" "GND"
 			(at 255.27 63.4999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4076,7 +4076,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RXD"
+		(property "Value" "VDD"
 			(at 255.27 57.1499 90)
 			(show_name no)
 			(do_not_autoplace no)

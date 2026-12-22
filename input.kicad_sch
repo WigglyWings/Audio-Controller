@@ -5,10 +5,12 @@
 	(uuid "11b3e433-4654-41d9-8c9b-db98f45a76b4")
 	(paper "A4")
 	(title_block
-		(title "Digital and analog input")
+		(title "Digital input devices")
 		(date "2026-12-12")
 		(rev "N/A")
 		(company "David Cafourek")
+		(comment 1 "Includes user input for the device")
+		(comment 2 "Three buttons and one rotary encoder")
 	)
 	(lib_symbols
 		(symbol "Device:C"

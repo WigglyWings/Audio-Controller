@@ -3922,7 +3922,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/149/FDN335N-94274.pdf"
 			(at 87.63 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3969,6 +3969,16 @@
 		(property "Sim.Pins" "1=D 2=G 3=S"
 			(at 87.63 96.52 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Součástka" ""
+			(at 87.63 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
