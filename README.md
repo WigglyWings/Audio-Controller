@@ -19,10 +19,28 @@ To solve this problem, the MCU holds the power input ON using a P-channel MOSFET
 
 A **3.7V LiPo** battery is used as the power source. It can be recharged using a **USB** port located on the PCB. During normal operation, this battery would not fully discharge due to the minimum of 3.5V the OLED display module VBAT-IN connection requires for its internal charge pump. The battery is protected by a **RY2201** protection IC with **TP4057** IC in use to ensure safe charging. Two LEDs are present to inform about the charging status. They convey whether the battery is currently charging or has reached full charge and the USB cable is to be disconnected.
 
-For user input, **three buttons** are included. Each represents one function mentioned in the "Features" section. An **encoder** is used for volume control and a basic **SPST switch** for power toggling.[^1] An additional BOOT selection and RESET button can be found on the PCB, however they should not be exposed for the user to interact with them and are implemented only for easing development.
+For user input, **three buttons** are included. Each represents one function mentioned in the "Features" section. A **rotary encoder** is used for volume control and a basic **SPST switch** for power toggling.[^1] An additional BOOT selection and RESET button can be found on the PCB, however they should not be exposed for the user to interact with them and are implemented only for easing development.
+
+On the bottom of the PCB are located four test pads connected to the ESP32 UART interface for programing its flash memory. Additional test pads are not yet agreed upon and will be added in the final stage of the design. Documentation for the used integrated circuits can be found below.
+
+[^1]: As mentioned earlier, the circuit can retain power even after this switch has been set to the OFF position
+
+![Device architecture](./diagram.png)
 
 ## Documentation
 
-[ESP32 datasheet](https://documentation.espressif.com/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf), [OLED Display Module datasheet](https://www.lcsc.com/datasheet/C18723015.pdf)
+[ESP32 datasheet](https://documentation.espressif.com/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf), [OLED Display Module datasheet](https://www.lcsc.com/datasheet/C18723015.pdf), [TP4057 datasheet](http://toppwr.com/uploadfile/file/20230304/640302a47b738.pdf), [RY2201 datasheet](https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251630_RYCHIP-Semiconductor-Inc--RY2201_C370889.pdf), [INA181A3 datasheet](http://www.ti.com/lit/ds/symlink/ina181.pdf), [XC6222 datasheet](https://www.torexsemi.com/file/xc6222/XC6222.pdf)
 
-[^1]: As mentioned earlier, the circuit can retain power even after this switch has been set to the OFF position
+## Electrical characteristics
+
+*There was not a functional prototype yet, therefore all of the mentioned values are raw aproximations.*
+| Quantity              | Value | Unit |
+|-----------------------|-------|------|
+| I<sub>operating</sub> | 40    | mA   |
+| I<sub>peak</sub>      | 500   | mA   |
+| V<sub>cutoff</sub>    | 3.55  | V    |
+| C<sub>battery</sub>   | 400   | mAh  |
+| t<sub>lifespan</sub>  | 6     | h    |
+
+Voltage output by the INA181 can be found with the formula $$U_{OUT} = I_{LOAD} * R_{SENSE} * 100$$
+For detection of the battery voltage the following voltage divider formula can be used. $$U_{BATT} = U_{DIVIDER}(frac{R_10 + R_11}{R_11})$$
