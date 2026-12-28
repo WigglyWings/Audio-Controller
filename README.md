@@ -33,7 +33,7 @@ On the bottom of the PCB are located four test pads connected to the ESP32 UART 
 
 ## Electrical characteristics
 
-*There was not a functional prototype yet, therefore all of the mentioned values are raw aproximations.*
+*There was not a functional prototype yet, therefore all of the mentioned values are raw estimations.*
 | Quantity              | Value | Unit |
 |-----------------------|-------|------|
 | I<sub>operating</sub> | 40    | mA   |
