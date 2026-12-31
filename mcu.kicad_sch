@@ -1681,7 +1681,7 @@
 		(uuid "23db577b-45e4-4787-b21a-9bccd603a03f")
 	)
 	(rectangle
-		(start 74.676 27.94)
+		(start 72.39 27.94)
 		(end 106.68 48.26)
 		(stroke
 			(width 0)
@@ -1788,7 +1788,7 @@
 	)
 	(text "Status LED"
 		(exclude_from_sim no)
-		(at 80.772 26.416 0)
+		(at 78.486 26.416 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -2060,10 +2060,6 @@
 		(at 99.06 90.17)
 		(uuid "dd3bd37f-5b0b-45fb-9ed2-5b5c8c6de6dd")
 	)
-	(no_connect
-		(at 99.06 128.27)
-		(uuid "f5aa3f63-e741-41ea-b25a-7f7da76f394a")
-	)
 	(wire
 		(pts
 			(xy 106.68 77.47) (xy 114.3 77.47)
@@ -2306,7 +2302,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 38.1) (xy 81.28 38.1)
+			(xy 74.93 38.1) (xy 81.28 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2546,6 +2542,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 128.27) (xy 104.14 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0013dde-13a0-4d87-b70d-e1115cded220")
+	)
+	(wire
+		(pts
 			(xy 101.6 110.49) (xy 99.06 110.49)
 		)
 		(stroke
@@ -2593,16 +2599,6 @@
 			(type default)
 		)
 		(uuid "c25dbdcb-83d5-47e9-abca-31193b698128")
-	)
-	(wire
-		(pts
-			(xy 78.74 35.56) (xy 78.74 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce65dc7e-24be-4c5b-83c5-e80b8b70a9f7")
 	)
 	(wire
 		(pts
@@ -2951,6 +2947,26 @@
 		)
 		(uuid "931713a9-cd93-40b4-8013-9c3e381673a3")
 	)
+	(label "IO32"
+		(at 74.93 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "99cc17c8-2013-4a3c-92cf-ddc10c72032e")
+	)
+	(label "IO32"
+		(at 104.14 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a0e47ec4-5e32-43c0-b24b-2122d7083919")
+	)
 	(label "TXD"
 		(at 243.84 43.18 0)
 		(effects
@@ -3079,17 +3095,6 @@
 			(justify left)
 		)
 		(uuid "9064978a-3105-4749-94ca-20e5f847038e")
-	)
-	(hierarchical_label "VDD"
-		(shape input)
-		(at 78.74 35.56 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9d7d6a15-3712-4a6f-b11e-3d875af8ea67")
 	)
 	(hierarchical_label "OLED_PWRUP"
 		(shape output)
