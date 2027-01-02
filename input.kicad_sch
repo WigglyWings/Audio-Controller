@@ -13,6 +13,290 @@
 		(comment 2 "Three buttons and one rotary encoder")
 	)
 	(lib_symbols
+		(symbol "Connector_Generic_MountingPin:Conn_01x05_MountingPin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x05_MountingPin"
+				(at 1.27 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connectable mounting pin connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??-1MP*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x05_MountingPin_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -7.112) (xy 1.016 -7.112)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "Mounting"
+					(at 0 -6.731 0)
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 3.048)
+					(name "MountPin"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -945,6 +1229,18 @@
 		(uuid "744a351e-cada-473c-bc41-b6a653128aeb")
 	)
 	(rectangle
+		(start 162.56 50.8)
+		(end 227.33 82.55)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bce12298-b6bf-49d3-bf32-ecc631f84ecb")
+	)
+	(rectangle
 		(start 92.71 93.98)
 		(end 133.35 138.43)
 		(stroke
@@ -992,6 +1288,18 @@
 		)
 		(uuid "ce6f6a72-a599-4d0d-a19a-6517516ab341")
 	)
+	(text "PCB Connectors"
+		(exclude_from_sim no)
+		(at 171.704 49.022 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "e8d86df9-fc18-4db3-980b-c698b26e504d")
+	)
 	(text "Play/pause button"
 		(exclude_from_sim no)
 		(at 103.378 91.948 0)
@@ -1003,6 +1311,46 @@
 			)
 		)
 		(uuid "fcd3fe2c-9970-4e86-b208-8f934f526701")
+	)
+	(text_box "Pins must be verically flipped for same-side FFCs to connect correctly"
+		(exclude_from_sim no)
+		(at 203.2 71.12 0)
+		(size 22.86 10.0822)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "8ecb38ea-17b2-42f4-9630-842ffef6e3e5")
+	)
+	(text_box "The buttons will have their own PCB that will be connected to the main PCB via an FFC."
+		(exclude_from_sim no)
+		(at 165.1 73.2424 0)
+		(size 35.56 8.0376)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d9a85b73-7f15-4261-adc1-56431a7596d2")
 	)
 	(text_box "C19-C21 part capacitance of 47μF was selected due to the dielectric DC bias voltage and temperature propeties lower this capacitance approximately down to the desired 22μF."
 		(exclude_from_sim no)
@@ -1066,6 +1414,14 @@
 		(color 0 0 0 0)
 		(uuid "c0cb41dd-4824-4c55-bc2a-19b414b86415")
 	)
+	(no_connect
+		(at 179.07 68.58)
+		(uuid "521c9a24-056a-44c9-aa69-53cd9a742a7c")
+	)
+	(no_connect
+		(at 212.09 68.58)
+		(uuid "d2565a38-9458-4618-9989-ec9943d0c232")
+	)
 	(wire
 		(pts
 			(xy 96.52 64.77) (xy 96.52 72.39)
@@ -1075,6 +1431,36 @@
 			(type default)
 		)
 		(uuid "0364a5f9-089b-4e0b-879a-bde6e73b002e")
+	)
+	(wire
+		(pts
+			(xy 171.45 55.88) (xy 173.99 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a564890-b105-497b-b072-5ea4d1ac764e")
+	)
+	(wire
+		(pts
+			(xy 171.45 58.42) (xy 173.99 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22da0d61-0292-4e3a-a180-593a938c501e")
+	)
+	(wire
+		(pts
+			(xy 171.45 63.5) (xy 171.45 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25bc1d4d-85ce-430e-97a6-191e1102ca63")
 	)
 	(wire
 		(pts
@@ -1188,6 +1574,26 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 53.34) (xy 195.58 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "516179b9-8518-4ca1-b0b8-193e1d0633e2")
+	)
+	(wire
+		(pts
+			(xy 195.58 53.34) (xy 207.01 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56ffc6c4-af10-4b63-8fff-8f6582ea4545")
+	)
+	(wire
+		(pts
 			(xy 146.05 129.54) (xy 146.05 127)
 		)
 		(stroke
@@ -1228,6 +1634,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 60.96) (xy 207.01 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cf030a2-d4ae-4beb-a9aa-522764f2ff8a")
+	)
+	(wire
+		(pts
 			(xy 104.14 62.23) (xy 106.68 62.23)
 		)
 		(stroke
@@ -1248,6 +1664,16 @@
 	)
 	(wire
 		(pts
+			(xy 171.45 60.96) (xy 173.99 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76a5174d-3099-4aec-9b53-0ca4cfeb46b3")
+	)
+	(wire
+		(pts
 			(xy 99.06 101.6) (xy 99.06 104.14)
 		)
 		(stroke
@@ -1255,6 +1681,16 @@
 			(type default)
 		)
 		(uuid "8636f00c-556a-4d9d-90f4-e66c5e86bf3d")
+	)
+	(wire
+		(pts
+			(xy 171.45 63.5) (xy 173.99 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89439b74-0531-4c59-ba66-b9a7491b2fb7")
 	)
 	(wire
 		(pts
@@ -1275,6 +1711,16 @@
 			(type default)
 		)
 		(uuid "918e14b0-003a-41d3-9a57-59052778835b")
+	)
+	(wire
+		(pts
+			(xy 204.47 63.5) (xy 207.01 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9322fe55-439f-4049-a24a-8f2945a69dd4")
 	)
 	(wire
 		(pts
@@ -1308,6 +1754,26 @@
 	)
 	(wire
 		(pts
+			(xy 171.45 53.34) (xy 173.99 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad38fc89-e224-42c8-a702-347ea3f357fd")
+	)
+	(wire
+		(pts
+			(xy 204.47 55.88) (xy 207.01 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b56e70d9-66a7-43b6-8e2f-ffdd816aa0d3")
+	)
+	(wire
+		(pts
 			(xy 162.56 116.84) (xy 162.56 114.3)
 		)
 		(stroke
@@ -1335,6 +1801,16 @@
 			(type default)
 		)
 		(uuid "c5451e5d-fb0d-4a55-90bc-a25e624ca51b")
+	)
+	(wire
+		(pts
+			(xy 204.47 58.42) (xy 207.01 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6c088cc-abe9-4d49-a7ad-8df45b2e41e1")
 	)
 	(wire
 		(pts
@@ -1427,6 +1903,28 @@
 		)
 		(uuid "1f2c8fa4-9317-40ed-8f03-5a15a5ccd736")
 	)
+	(hierarchical_label "SW2"
+		(shape output)
+		(at 204.47 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2799d9b6-7f8f-42e9-903e-b3e1e4ee0cf6")
+	)
+	(hierarchical_label "SW3"
+		(shape output)
+		(at 204.47 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2fe15641-7ded-4927-89ff-5a7021615107")
+	)
 	(hierarchical_label "VDD"
 		(shape input)
 		(at 146.05 101.6 90)
@@ -1462,6 +1960,17 @@
 	)
 	(hierarchical_label "VDD"
 		(shape input)
+		(at 204.47 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "61f70a48-7002-4499-b9a6-ce93a669a7cd")
+	)
+	(hierarchical_label "VDD"
+		(shape input)
 		(at 193.04 101.6 90)
 		(effects
 			(font
@@ -1470,6 +1979,17 @@
 			(justify left)
 		)
 		(uuid "6eccbb3f-e297-4b41-b02d-434e0cc8a300")
+	)
+	(hierarchical_label "SW3"
+		(shape output)
+		(at 171.45 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7a8c5f73-301a-4b57-9a3c-fcc32c2df888")
 	)
 	(hierarchical_label "VDD"
 		(shape input)
@@ -1492,6 +2012,50 @@
 			(justify left)
 		)
 		(uuid "85c60102-27b1-4e4d-87ef-f3f82c24d9bc")
+	)
+	(hierarchical_label "SW1"
+		(shape output)
+		(at 171.45 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8e99f730-593f-4c0d-8407-03e476d8700f")
+	)
+	(hierarchical_label "SW2"
+		(shape output)
+		(at 171.45 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "96c015ef-ab50-40ab-a256-5d63c712e485")
+	)
+	(hierarchical_label "SW1"
+		(shape output)
+		(at 204.47 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9f2d1251-0cbb-4074-a3f0-994078a5b4a1")
+	)
+	(hierarchical_label "VDD"
+		(shape input)
+		(at 171.45 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d7295bf4-f99a-4efd-a413-8a7316c58669")
 	)
 	(hierarchical_label "ENCA"
 		(shape output)
@@ -1822,6 +2386,84 @@
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/1094a12e-fb24-4df9-8587-68dba976d4cc"
 					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 171.45 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "300b3217-c545-44d8-b6cb-be150d51b83d")
+		(property "Reference" "#PWR039"
+			(at 171.45 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 171.45 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 171.45 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e07298b9-0aa6-480c-83ef-cb68044f6dfe")
+		)
+		(instances
+			(project "Audio-Controller"
+				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/1094a12e-fb24-4df9-8587-68dba976d4cc"
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -2560,6 +3202,272 @@
 			(project "Audio-Controller"
 				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/1094a12e-fb24-4df9-8587-68dba976d4cc"
 					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic_MountingPin:Conn_01x05_MountingPin")
+		(at 212.09 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aefdb510-5afa-42e2-b190-29d9186fe1c9")
+		(property "Reference" "J5"
+			(at 214.63 57.5055 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_INPUT"
+			(at 214.63 60.0455 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C5213728_FPC-SMD_5P-P0_50_HCTL_HC-FPC-05-10-5RLTAG"
+			(at 212.09 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 212.09 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connectable mounting pin connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 212.09 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "63b13ffc-f18b-43b5-82d6-7fc0880e5c08")
+		)
+		(pin "4"
+			(uuid "1bd3c37d-74b0-4d83-a47c-57ede110c877")
+		)
+		(pin "2"
+			(uuid "ef061e8d-ce9e-4e63-963e-ef9d1b97768d")
+		)
+		(pin "3"
+			(uuid "f887ffdf-2de7-4a01-ac09-6c2ccbab5679")
+		)
+		(pin "MP"
+			(uuid "eeb94ea7-1923-44b5-9527-4c83719aaf2b")
+		)
+		(pin "5"
+			(uuid "5d9a2c8b-6293-4443-b99b-87983b83c04f")
+		)
+		(instances
+			(project "Audio-Controller"
+				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/1094a12e-fb24-4df9-8587-68dba976d4cc"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic_MountingPin:Conn_01x05_MountingPin")
+		(at 179.07 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ca6ed684-275d-40e9-886a-a59e479f4513")
+		(property "Reference" "J4"
+			(at 181.61 57.5055 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_INPUT"
+			(at 181.61 60.0455 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C5213728_FPC-SMD_5P-P0_50_HCTL_HC-FPC-05-10-5RLTAG"
+			(at 179.07 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connectable mounting pin connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 179.07 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2610c835-4b24-4e04-b5b1-0c761b16a07e")
+		)
+		(pin "4"
+			(uuid "fd26bc9c-24c2-401b-8427-fc4edb2bbd97")
+		)
+		(pin "2"
+			(uuid "54a97a5c-cff9-4e44-8c8f-20f32143813c")
+		)
+		(pin "3"
+			(uuid "4ae316d2-3f5e-4288-8a7a-9122c236154b")
+		)
+		(pin "MP"
+			(uuid "9c5edcc0-cae7-4f73-876f-9767e64a25f9")
+		)
+		(pin "5"
+			(uuid "2c38f0f5-52f6-4cc5-b503-fa575a098129")
+		)
+		(instances
+			(project "Audio-Controller"
+				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/1094a12e-fb24-4df9-8587-68dba976d4cc"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 195.58 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ce35a24a-aeb6-40ad-b5b2-a765134088cc")
+		(property "Reference" "#PWR040"
+			(at 195.58 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 195.58 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 195.58 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 195.58 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "87ec54e4-c263-45fa-b186-85c9e20c40ea")
+		)
+		(instances
+			(project "Audio-Controller"
+				(path "/10cd2110-82a0-4b34-848a-8c73d865da83/1094a12e-fb24-4df9-8587-68dba976d4cc"
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
