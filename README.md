@@ -21,7 +21,9 @@ A **3.7V LiPo** battery is used as the power source. It can be recharged using a
 
 For user input, **three buttons** are included. Each represents one function mentioned in the "Features" section. A **rotary encoder** is used for volume control and a basic **SPST switch** for power toggling.[^1] An additional BOOT selection and RESET button can be found on the PCB, however they should not be exposed for the user to interact with them and are implemented only for easing development.
 
-On the bottom of the PCB are located four test pads connected to the ESP32 UART interface for programing its flash memory. Additional test pads are not yet agreed upon and will be added in the final stage of the design. Documentation for the used integrated circuits can be found below.
+Due to the size of the design, the received PCB will be split into **one main board and two sub-boards**. The main board contains the power ciruitry, the MCU and the rotary encoder. On the second could be found the buttons and the last board houses the OLED module with its circuitry. These sub-boards are connected to the main board using FFC cables. This approach was selected in order to lower manufacturing costs and to waive the need for a bigger enclosure.
+
+On the bottom of the PCB are located four test pads connected to the ESP32 UART interface for programing its flash memory. Additional three test pads are connected to MCU **GPIO 33 to 35**. On GPIO 32can be found a **custom LED**, which can be programmed in firmware for debugging needs. Documentation for the used integrated circuits can be found in the section *Documentation* below.
 
 [^1]: As mentioned earlier, the circuit can retain power even after this switch has been set to the OFF position
 
