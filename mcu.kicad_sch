@@ -3841,7 +3841,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG"
+		(property "Footprint" "lcsc_footprints:C2835016_KEY-SMD_GT-TC191A-H026-L60"
 			(at 201.93 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -5389,7 +5389,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG"
+		(property "Footprint" "lcsc_footprints:C2835016_KEY-SMD_GT-TC191A-H026-L60"
 			(at 242.57 101.6 0)
 			(hide yes)
 			(show_name no)
